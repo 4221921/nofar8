@@ -22,6 +22,7 @@
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:layout_marginTop="16dp"
+        android:onClick="onOperatorClick"
         android:text="-"
         app:layout_constraintTop_toBottomOf="@+id/et_dis"
         tools:layout_editor_absoluteX="253dp" />
@@ -32,6 +33,7 @@
         android:layout_height="wrap_content"
         android:layout_marginTop="16dp"
         android:layout_marginEnd="92dp"
+        android:onClick="onOperatorClick"
         android:text="+"
         app:layout_constraintEnd_toStartOf="@+id/btnm"
         app:layout_constraintTop_toBottomOf="@+id/et_dis" />
@@ -41,6 +43,7 @@
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:layout_marginTop="24dp"
+        android:onClick="onOperatorClick"
         android:text="*"
         app:layout_constraintEnd_toEndOf="@+id/btnp"
         app:layout_constraintStart_toStartOf="@+id/btnp"
@@ -51,6 +54,7 @@
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:layout_marginTop="24dp"
+        android:onClick="onOperatorClick"
         android:text="/"
         app:layout_constraintEnd_toEndOf="@+id/btnm"
         app:layout_constraintStart_toStartOf="@+id/btnm"
@@ -62,6 +66,7 @@
         android:layout_height="wrap_content"
         android:layout_marginStart="42dp"
         android:layout_marginTop="24dp"
+        android:onClick="onClearClick"
         android:text="A/C"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toBottomOf="@+id/btnmul" />
@@ -72,6 +77,7 @@
         android:layout_height="wrap_content"
         android:layout_marginTop="24dp"
         android:layout_marginEnd="42dp"
+        android:onClick="onEqualClick"
         android:text="="
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintTop_toBottomOf="@+id/btndiv" />
